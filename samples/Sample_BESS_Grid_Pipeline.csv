@@ -1,0 +1,16 @@
+﻿Lead_ID,State,Plant_Name,Utility_or_Developer,Status,Technology,Nameplate_Capacity_MW,Balancing_Authority,Live_Regulatory_Triggers
+BESS-2026-001,CA,[REDACTED — Unlocked in Full Pack],[REDACTED],L,Batteries,59.5,California Independent System Operator,opposition
+BESS-2026-002,CA,[REDACTED — Unlocked in Full Pack],[REDACTED],T,Batteries,54.1,California Independent System Operator,moratorium
+BESS-2026-003,NY,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,3.9,New York Independent System Operator,moratorium
+BESS-2026-004,NY,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,3.9,New York Independent System Operator,moratorium
+BESS-2026-005,NY,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,3.7,New York Independent System Operator,moratorium
+BESS-2026-006,NY,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,3.7,New York Independent System Operator,moratorium
+BESS-2026-007,WY,[REDACTED — Unlocked in Full Pack],[REDACTED],P,Batteries,400.0,Western Area Power Administration - Rocky Mountain Region,None detected
+BESS-2026-008,TX,[REDACTED — Unlocked in Full Pack],[REDACTED],P,Batteries,306.0,"Electric Reliability Council of Texas, Inc.",None detected
+BESS-2026-009,TX,[REDACTED — Unlocked in Full Pack],[REDACTED],P,Batteries,300.0,"Electric Reliability Council of Texas, Inc.",None detected
+BESS-2026-010,GA,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,265.0,"Southern Company Services, Inc. - Trans",None detected
+BESS-2026-011,GA,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,265.0,"Southern Company Services, Inc. - Trans",None detected
+BESS-2026-012,AZ,[REDACTED — Unlocked in Full Pack],[REDACTED],U,Batteries,250.0,Arizona Public Service Company,None detected
+BESS-2026-013,TX,[REDACTED — Unlocked in Full Pack],[REDACTED],P,Batteries,200.0,"Electric Reliability Council of Texas, Inc.",None detected
+BESS-2026-014,OR,[REDACTED — Unlocked in Full Pack],[REDACTED],L,Batteries,200.0,Portland General Electric Company,None detected
+BESS-2026-015,TX,[REDACTED — Unlocked in Full Pack],[REDACTED],P,Batteries,200.0,"Electric Reliability Council of Texas, Inc.",None detected
